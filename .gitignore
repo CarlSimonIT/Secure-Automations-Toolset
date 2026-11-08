@@ -3,6 +3,8 @@
 *.code-workspace
 .vscode\*
 .\output*
+.\output\*
+
 # Compiled source #
 ###################
 *.com
