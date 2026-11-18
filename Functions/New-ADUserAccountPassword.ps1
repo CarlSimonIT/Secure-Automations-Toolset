@@ -8,7 +8,7 @@ function New-ADUserAccountPassword {
       HelpMessage = "UserPrincipalName of an Active Directory user account."
     )]
     [ValidatePattern(
-      '^[^\/\\\[\]\:\;\|\=\,\+\*\?\<\>\@\"]{2,62}@[a-z][a-z0-9-\.]{2,63}$'
+      '^[^\/\\\[\]\:\;\|\=\,\+\*\?\<\>\@\"]{2,62}@[-a-z][a-z0-9-\.]{2,63}$'
     )]
     [System.String]
     [Alias('upn')]
