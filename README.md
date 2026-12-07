@@ -1,7 +1,7 @@
 # Secure Automations Toolset
 
 ### Overview
-**Secure Automations Toolset** is a helper module for the generation and storage of sensitive strings in an online location. 
+**Secure Automations Toolset** is a helper module for the generation and storage of sensitive strings in an online Bitwarden Vault and the offline Windows Credential Manager. 
 
 ### Manual Prerequisites
 <details>
