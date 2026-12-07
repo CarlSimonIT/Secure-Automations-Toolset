@@ -4,7 +4,7 @@
 .vscode\*
 .\output*
 .\output\*
-
+.\Ideas-Aspirations-Notes-Reference.ps1
 # Compiled source #
 ###################
 *.com
