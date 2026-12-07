@@ -1,40 +1,38 @@
 # Secure Automations Toolset
 
-## Overview
-**Secure Automations Toolset** (SAT) provides PowerShell 7 wrapper functions for the [Bitwarden Password Manager CLI](https://bitwarden.com/help/cli/).  
+### Overview
+**Secure Automations Toolset** (SAT) provides PowerShell 7 wrapper functions for the [Bitwarden Password Manager CLI](https://bitwarden.com/help/cli/). 
 
-## Demonstration
-[![Video-Secure Automations Toolset Demonstration](https://img.youtube.com/vi/Qf-CLud4Wqo/0.jpg)](https://www.youtube.com/watch?v=Qf-CLud4Wqo)
+### Requirements
+<details>
+  <summary>Bitwarden Account</summary>
 
-## Requirements
-In addition to the PowerShell script module file (`Secure-Automations-Toolset.psm1`) other necessary conditions for using SAT are:  
-* Internet connectivity. 
-* PowerShell 7. 
-* A Bitwarden account with a Bitwarden Vault in the Free tier or above. Paying for Bitwarden is not necessary. 
-* The ability to log into that instance of Windows with a non-admin account. 
-* Credentials of an account holding membership in the local Administrators group. Logging into Windows as admin will not be necessary. 
+  Sign up for an online Bitwarden account with a Bitwarden Vault in the [Free tier](https://bitwarden.com/go/start-free) or above. Paying for Bitwarden is not necessary. 
 
-Optional items: 
-* A personal [Microsoft Account](https://account.microsoft.com/account/) (MSA) in the Free tier and configured to be a [passwordless account](https://support.microsoft.com/en-us/windows/go-passwordless-with-your-microsoft-account-585a71d7-2295-4878-aeac-a014984df856). 
-* OneDrive desktop application with the MSA signed-in and syncing to the cloud. Do not enable [OneDrive Backup](https://support.microsoft.com/en-us/office/turn-on-onedrive-backup-4e44ceab-bcdf-4d17-9ae0-6f00f6080adb) unless you can confirm that the contents of your Documents, Desktop, and Pictures libraries are below 5GB. [Data loss](https://askleo.com/onedrive-backup-versus-using-onedrive-for-backup-even-though-onedrive-isnt-backup/) can result. 
+  Enable 2-factor authentication with your preferred authenticator app. [Authy by Twilio](https://www.authy.com/) and the [Bitwarden Authenticator](https://bitwarden.com/products/authenticator/) are available for Android and iOS. 
+
+  [![Video-New Bitwarden Account](https://github.com/CarlSimonIT/Secure-Automations-Toolset/blob/main/Visuals/YouTube%20Thumbnail_vA%2000%20New%20Bitwarden%20Account.jpg?raw=true)](https://youtu.be/X-x_XVdrgw0)
+</details>
+
+
+<details>
+  <summary>PowerShell 7</summary>
+
+  Install with the code below or one of the available alternatives for installing [PowerShell 7 on Windows](https://learn.microsoft.com/en-us/powershell/scripting/install/installing-powershell-on-windows). 
+
+  ```powershell
+  Invoke-Expression "& { $(Invoke-RestMethod https://aka.ms/install-powershell.ps1) } -UseMSI"
+  ```
+</details>
+
+
+
+
 
 ## Start
 ### PowerShell 7
-Launch Windows PowerShell in an elevated security context. Execute the line below to download & install PowerShell 7. 
-```powershell
-Invoke-Expression "& { $(Invoke-RestMethod https://aka.ms/install-powershell.ps1) } -UseMSI"
-```
-
-> [!NOTE]
-> Several alternatives for installing [PowerShell 7 on Windows](https://learn.microsoft.com/en-us/powershell/scripting/install/installing-powershell-on-windows) are available. 
-
-Close Windows PowerShell. 
 
 ### Bitwarden Account
-Visit [vault.bitwarden.com](https://vault.bitwarden.com/#/login) and select **create account**. Sign up for a [free Bitwarden vault](https://bitwarden.com/go/start-free/). Create a Bitwarden Organization with a title to match your lab environment. Accept the free offer for Bitwarden Secrets Manager. 
-
-[![Video-New Bitwarden Account](https://img.youtube.com/vi/i_uSPgdqVO8/0.jpg)](https://www.youtube.com/watch?v=i_uSPgdqVO8)
-
 ### Bitwarden Desktop Application
 Download and install the [Bitwarden Desktop Application](https://bitwarden.com/download/). Authenticate with the Bitwarden account created above. 
 
